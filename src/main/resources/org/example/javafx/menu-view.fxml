@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<!-- iFood-like styled Menu (only FXML changes) -->
+<BorderPane xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="org.example.javafx.MenuController"
+            prefWidth="1200" prefHeight="700"
+            style="-fx-font-family: 'Segoe UI', Roboto, Arial; -fx-background-color: linear-gradient(to bottom right,#fffdfd,#f7f7f7);">
+
+    <!-- Sidebar -->
+    <left>
+        <VBox spacing="14" prefWidth="220" style="-fx-background-color:#141414; -fx-padding:18 12 18 12;">
+            <children>
+                <Label text="Mane Delivery" style="-fx-text-fill:white; -fx-font-weight:700; -fx-font-size:20; -fx-padding:0 0 8 0;" />
+
+                <!-- Primary action button styled like iFood accent -->
+                <Button fx:id="btnNovoPedido" text="Novo Pedido" onAction="#onNovoPedido"
+                    style="-fx-background-color: linear-gradient(#ff6b81,#ff495f); -fx-text-fill:white; -fx-font-weight:700; -fx-background-radius:10; -fx-pref-width:196; -fx-pref-height:44; -fx-cursor: hand;" />
+
+                <Button fx:id="btnPedidos" text="Pedidos" onAction="#onGerenciarPedido"
+                    style="-fx-background-color: transparent; -fx-text-fill:#e9e9e9; -fx-alignment:center-left; -fx-padding:10 12; -fx-pref-width:196; -fx-cursor: hand;" />
+
+                <Button fx:id="btnRelatorio" text="Relatório" onAction="#onRelatorio"
+                    style="-fx-background-color: transparent; -fx-text-fill:#e9e9e9; -fx-alignment:center-left; -fx-padding:10 12; -fx-pref-width:196; -fx-cursor: hand;" />
+
+                <Button fx:id="btnProdutos" text="Produtos" onAction="#onCadProduto"
+                    style="-fx-background-color: transparent; -fx-text-fill:#e9e9e9; -fx-alignment:center-left; -fx-padding:10 12; -fx-pref-width:196; -fx-cursor: hand;" />
+
+                <Button fx:id="btnTipoPagamento" text="Tipos de Pagamento" onAction="#onCadTipoPagamento"
+                    style="-fx-background-color: transparent; -fx-text-fill:#e9e9e9; -fx-alignment:center-left; -fx-padding:10 12; -fx-pref-width:196; -fx-cursor: hand;" />
+
+                <VBox />
+
+                <Button fx:id="btnSair" text="Sair" onAction="#onSair"
+                    style="-fx-background-color:#ffd6d6; -fx-text-fill:#8b0000; -fx-background-radius:8; -fx-pref-width:196; -fx-pref-height:40; -fx-cursor: hand;" />
+            </children>
+        </VBox>
+    </left>
+
+    <!-- Top bar (minimal) -->
+    <top>
+        <HBox style="-fx-background-color: white; -fx-padding:8 14; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.04), 6,0,0,2);" />
+    </top>
+
+    <!-- Content area -->
+    <center>
+        <StackPane style="-fx-padding:28;">
+            <children>
+                <StackPane style="-fx-background-color: white; -fx-background-radius:12; -fx-effect: dropshadow(two-pass-box, rgba(0,0,0,0.06), 12,0,0,6); -fx-padding:28; -fx-pref-height:560; -fx-pref-width:860;">
+                    <children>
+                        <Label text="Bem‑vindo ao ManeDeliveryFX" style="-fx-font-size:20; -fx-text-fill:#333333; -fx-font-weight:700;" />
+                    </children>
+                </StackPane>
+            </children>
+        </StackPane>
+    </center>
+
+</BorderPane>

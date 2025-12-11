@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="02498699-a8d7-4c7f-9000-a5b885ec1d48" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/pedidos.pdf" beforeDir="false" afterPath="$PROJECT_DIR$/pedidos.pdf" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/javafx/FormProdutoController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/javafx/FormProdutoController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/javafx/GerenciarPedidosController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/javafx/GerenciarPedidosController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/javafx/ManeDeliveryFX.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/javafx/ManeDeliveryFX.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/javafx/MenuController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/javafx/MenuController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/javafx/NovoPedidoController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/javafx/NovoPedidoController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/javafx/TabProdutoController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/javafx/TabProdutoController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/javafx/db/dals/CategoriaDAL.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/javafx/db/dals/CategoriaDAL.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/javafx/db/dals/MarcaDAL.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/javafx/db/dals/MarcaDAL.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/javafx/db/dals/PedidoDAL.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/javafx/db/dals/PedidoDAL.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/javafx/db/dals/ProdutoDAL.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/javafx/db/dals/ProdutoDAL.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/javafx/db/dals/TipoPagamentoDAL.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/javafx/db/dals/TipoPagamentoDAL.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/javafx/reports/PedidoReports.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/javafx/reports/PedidoReports.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/org/example/javafx/form-produto-view.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/org/example/javafx/form-produto-view.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/org/example/javafx/gerenciar-pedidos-view.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/org/example/javafx/gerenciar-pedidos-view.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/org/example/javafx/menu-view.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/org/example/javafx/menu-view.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/org/example/javafx/novo-pedido-view.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/org/example/javafx/novo-pedido-view.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/org/example/javafx/tab-produto-view.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/org/example/javafx/tab-produto-view.fxml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+        <option value="FxmlFile" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5
+}</component>
+  <component name="ProjectId" id="34Rc8eBYGSFs1W1je2x4o1T4dZ4" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.HelloApplication.executor": "Run",
+    "Application.ManeDeliveryFX.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_directory_selection": "D:/F2BSI/ManeDeliveryFX/src/main/java/org/example/javafx",
+    "last_opened_file_path": "C:/Users/user/Desktop/ManeDeliveryFX",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "preferences.editor",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\F2BSI\ManeDeliveryFX\src\main\java\org\example\javafx\util" />
+      <recent name="D:\F2BSI\ManeDeliveryFX\src\main\resources\org\example\javafx" />
+      <recent name="C:\Users\guilh\IdeaProjects\JavaFX\src\main\java\org\example\javafx" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="ManeDeliveryFX" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="ALTERNATIVE_JRE_PATH" value="24" />
+      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
+      <option name="MAIN_CLASS_NAME" value="org.example.javafx.ManeDeliveryFX" />
+      <module name="JavaFX" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.javafx.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.ManeDeliveryFX" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-a94e463ab2e7-intellij.indexing.shared.core-IU-243.26053.27" />
+        <option value="bundled-js-predefined-d6986cc7102b-1632447f56bf-JavaScript-IU-243.26053.27" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="02498699-a8d7-4c7f-9000-a5b885ec1d48" name="Changes" comment="" />
+      <created>1761179670556</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1761179670556</updated>
+      <workItem from="1764434567824" duration="5183000" />
+      <workItem from="1764543275575" duration="4852000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/org/example/javafx/db/dals/TipoPagamentoDAL.java</url>
+          <line>53</line>
+          <option name="timeStamp" value="3" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.StackPane?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.javafx.FormProdutoController" prefWidth="600" prefHeight="500">
+
+       <top>
+              <HBox style="-fx-background-color: linear-gradient(to right,#ff6b81,#ff495f); -fx-padding:12 14;" alignment="CENTER_LEFT">
+                     <children>
+                            <Label text="Produtos" style="-fx-text-fill: white; -fx-font-size:16; -fx-font-weight:600;" />
+                     </children>
+              </HBox>
+       </top>
+
+       <center>
+              <VBox spacing="12">
+                     <padding>
+                            <Insets top="18.0" right="18.0" bottom="18.0" left="18.0" />
+                     </padding>
+
+                     <StackPane style="-fx-background-color: white; -fx-background-radius:10; -fx-padding:20; -fx-effect: dropshadow(two-pass-box, rgba(0,0,0,0.06), 10,0,0,4);">
+                            <children>
+                                   <VBox spacing="16">
+                                          <Label text="Cadastro de Produto" style="-fx-font-size:20; -fx-font-weight:700;"/>
+
+                                          <GridPane hgap="18" vgap="12">
+                                                 <Label text="Nome:" GridPane.rowIndex="0" GridPane.columnIndex="0" style="-fx-font-size: 14px;"/>
+                                                 <TextField fx:id="tfNome" GridPane.rowIndex="0" GridPane.columnIndex="1" promptText="Nome do produto" />
+
+                                                 <Label text="Preço:" GridPane.rowIndex="1" GridPane.columnIndex="0" style="-fx-font-size: 14px;"/>
+                                                 <TextField fx:id="tfPreco" GridPane.rowIndex="1" GridPane.columnIndex="1" promptText="Ex: 19.90" />
+
+                                                 <Label text="Volume:" GridPane.rowIndex="2" GridPane.columnIndex="0" style="-fx-font-size: 14px;"/>
+                                                 <TextField fx:id="tfVolume" GridPane.rowIndex="2" GridPane.columnIndex="1" promptText="Quantidade/volume" />
+
+                                                 <Label text="Categoria:" GridPane.rowIndex="3" GridPane.columnIndex="0" style="-fx-font-size: 14px;"/>
+                                                 <ComboBox fx:id="cbCategoria" GridPane.rowIndex="3" GridPane.columnIndex="1" />
+
+                                                 <Label text="Marca:" GridPane.rowIndex="4" GridPane.columnIndex="0" style="-fx-font-size: 14px;"/>
+                                                 <ComboBox fx:id="cbMarca" GridPane.rowIndex="4" GridPane.columnIndex="1" />
+
+                                                 <Label text="Descrição:" GridPane.rowIndex="5" GridPane.columnIndex="0" style="-fx-font-size: 14px;"/>
+                                                 <TextArea fx:id="txtDescricao" GridPane.rowIndex="5" GridPane.columnIndex="1" prefRowCount="4" promptText="Descrição do produto" />
+                                          </GridPane>
+                                          <!-- Hidden id field injected to controller -->
+                                          <TextField fx:id="tfId" visible="false" managed="false" />
+
+                                          <HBox spacing="12">
+                                                 <Button fx:id="btnSalvar" onAction="#onConfir" text="Salvar" style="-fx-background-color: linear-gradient(#ff6b81,#ff495f); -fx-text-fill:white; -fx-background-radius:8; -fx-cursor: hand;" />
+                                                 <Button fx:id="btnCancelar" onAction="#onCanc" text="Cancelar" style="-fx-background-color:#f0f0f0; -fx-text-fill:#333; -fx-background-radius:8; -fx-cursor: hand;" />
+                                          </HBox>
+                                   </VBox>
+                            </children>
+                     </StackPane>
+              </VBox>
+       </center>
+
+</BorderPane>
